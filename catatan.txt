@@ -1,0 +1,4 @@
+1. Untuk Jawaban soal php dasar ada di folder transisi-technical-text_PHPDasar
+2. Dalam menjalankan project laravel jalankan perintah:php artisan serve dan npm run dev di terminal project
+3.username:admin@transisi.id dan password : transisi
+4.database bernama transisi_test
